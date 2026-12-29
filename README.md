@@ -1,40 +1,32 @@
-# 💫 About Me:👋 Hi, I'm Aviral Pandey, a B.Tech CSE (AI & DS) student at GLA University(Mathura).
+<h1 align="center">Hi 👋, I'm Aviral Pandey</h1>
+<h3 align="center">A AI& Data Science student from GLA University,Mathura(UP)</h3>
 
-<br>💻 I'm passionate about Data Structures & Algorithms, Java, AI/DS, and Full-Stack Development. Currently, I'm focused on strengthening my problem-solving skills through regular coding and building real-world projects.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=aviral911&label=Profile%20views&color=0e75b6&style=flat" alt="aviral911" /> </p>
 
-🚀 I enjoy participating in hackathons, SIH, and team-based projects, where I work on turning ideas into practical solutions.
+- 🔭 I’m currently working on [Nabula OS](https://github.com/Shashwat-gla/NEBULA-OS- & https://github.com/aviral911/NEBULA-Kernel)
 
-🔧 Tech Stack
-HTML , CSS , JS
-React js , Tailwind CSS
-Java , c programming ,  Python
-DSA & Problem Solving skill , management skill
-Git & GitHub
-Spring Boot • Node.js
-Supabase
-AI Data Science
+- 🌱 I’m currently learning **Spring Boot, python , java , C, kernel devlopment**
 
-📚 Currently Learning: Advanced DSA, Backend Development & AI/DS
+- 👨‍💻 All of my projects are available at [https://aviral-portfolio-ruby.vercel.app/](https://aviral-portfolio-ruby.vercel.app/)
 
-🎯 Goal: Become a strong software engineer and build impactful technology.
+- 💬 Ask me about **💻 B.Tech CSE (AI & Data Science) student at GLA University, passionate about software development, operating systems, and problem-solving. Currently building NEBULA OS and exploring Data Structures and Algorithms. Always learning, building, and improving. Chess enthusiast and cricket lover.**
 
-⚡ Code. Learn. Build. Repeat.
-<br>
+- 📫 How to reach me **aviralpandey8604@gmail.com**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aviral__.18) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Https://www.linkedin.com/in/aviral-pandey-b3096637) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Aviral Pandey) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aviralpandey8604@gmail.com) 
+- ⚡ Fun fact **I enjoy understanding how things work behind the scenes, not just making them work.**
 
-# 💻 Tech Stack:
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aviral911&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aviral911&theme=default_repocard&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aviral911&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/aviral-pandey-b30966378/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/aviral-pandey-b30966378/" height="30" width="40" /></a>
+<a href="https://kaggle.com/https://www.kaggle.com/aviral911" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/aviral911" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/https://leetcode.com/u/aviral1232/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/aviral1232/" height="30" width="40" /></a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aviral911&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
 
----
-[![](https://visitcount.itsvg.in/api?id=aviral911&icon=0&color=0)](https://visitcount.itsvg.in)
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aviral911&show_icons=true&locale=en&layout=compact" alt="aviral911" /></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aviral911&show_icons=true&locale=en" alt="aviral911" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aviral911&" alt="aviral911" /></p>
