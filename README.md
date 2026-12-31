@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · aviral911</sub></p>
 <h1>aviral pandey</h1>
-<h2>Backend or systems engineer</h2>
+<h2>AI & Data science strudent </h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · C · Java</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>operating system based  · Jupyter Notebook · C · Java</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>1,227 contributions · 154 active days</p></td>
 </tr>
