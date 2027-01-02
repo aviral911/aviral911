@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 238" width="1100" height="238" role="img">
+<title>Technical focus map</title><desc>Three areas of focus: programming, systems, and data and AI. Machine learning is an area of study.</desc>
+<defs><linearGradient id="panel"><stop stop-color="#0d1426"/><stop offset="1" stop-color="#11162b"/></linearGradient><linearGradient id="rail"><stop stop-color="#a78bfa"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<rect x="2" y="2" width="1096" height="234" rx="17" fill="url(#panel)" stroke="#36466d" stroke-width="2"/>
+<path d="M170 28H930M170 28V52M550 28V52M930 28V52" stroke="#667caa" fill="none" stroke-width="1.5"/>
+<rect x="164" y="24" width="12" height="8" rx="4" fill="#a78bfa"><animate attributeName="x" values="164;924;164" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="20" y="51" width="340" height="162" rx="13" fill="#0a1122" stroke="#71f4e6" stroke-opacity=".36"/>
+<rect x="39" y="72" width="27" height="27" rx="6" fill="#71f4e6" fill-opacity=".12"/>
+<text x="52.5" y="91" fill="#71f4e6" text-anchor="middle" font-family="Consolas, monospace" font-size="14">01</text>
+<text x="76" y="91" fill="#71f4e6" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5" font-weight="700">PROGRAMMING</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#eaf3ff">
+<text x="40" y="133">C</text><text x="40" y="163">Java</text><text x="40" y="193">Python</text></g><rect x="380" y="51" width="340" height="162" rx="13" fill="#0a1122" stroke="#b4a1ff" stroke-opacity=".36"/>
+<rect x="399" y="72" width="27" height="27" rx="6" fill="#b4a1ff" fill-opacity=".12"/>
+<text x="412.5" y="91" fill="#b4a1ff" text-anchor="middle" font-family="Consolas, monospace" font-size="14">02</text>
+<text x="436" y="91" fill="#b4a1ff" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5" font-weight="700">SYSTEMS</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#eaf3ff">
+<text x="400" y="133">Linux / WSL</text><text x="400" y="163">GCC / NASM</text><text x="400" y="193">QEMU</text></g><rect x="740" y="51" width="340" height="162" rx="13" fill="#0a1122" stroke="#f8d38a" stroke-opacity=".36"/>
+<rect x="759" y="72" width="27" height="27" rx="6" fill="#f8d38a" fill-opacity=".12"/>
+<text x="772.5" y="91" fill="#f8d38a" text-anchor="middle" font-family="Consolas, monospace" font-size="14">03</text>
+<text x="796" y="91" fill="#f8d38a" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5" font-weight="700">DATA &amp; AI</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#eaf3ff">
+<text x="760" y="133">Jupyter</text><text x="760" y="163">SQL</text><text x="760" y="193">Machine Learning</text></g>
+</svg>
