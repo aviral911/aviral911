@@ -1,112 +1,200 @@
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · aviral911</sub></p>
-<h1>aviral pandey</h1>
-<h2>AI & Data science student </h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C3CE1,100:00D9FF&height=230&section=header&text=Aviral%20Pandey&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%26%20Data%20Science&descAlignY=60&descSize=18"/>
 
-<p><a href="https://github.com/aviral911">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/225933266?u=b1de3776c2eb81a87841838a27f2092e1a3dd4d2&amp;v=4" width="180" alt="aviral pandey GitHub avatar" />
-</td>
-</tr>
-</table>
+<a href="https://github.com/aviral911">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Student;Operating+System+Development;Data+Structures+%26+Algorithms;Building+NEBULA+OS;Learning.+Building.+Improving." alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<img src="https://avatars.githubusercontent.com/u/225933266?v=4" width="145" alt="Aviral Pandey"/>
+
+<br/><br/>
+
+<a href="https://github.com/aviral911">
+<img src="https://img.shields.io/badge/GitHub-aviral911-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/aviral911?tab=followers">
+<img src="https://img.shields.io/github/followers/aviral911?style=for-the-badge&color=6C3CE1&logo=github"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=aviral911&style=for-the-badge&color=00A6C7&label=PROFILE+VIEWS"/>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>operating system based  · Jupyter Notebook · C · Java</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 3 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,227 contributions · 154 active days</p></td>
-</tr>
-</table>
+## 👨‍💻 About Me
 
-<h2>Proof at a glance</h2>
+```yaml
+Name: Aviral Pandey
+Education: B.Tech Computer Science
+Specialization: AI & Data Science
+University: GLA University
+Current Focus:
+  - Operating System Development
+  - Data Structures and Algorithms
+  - Artificial Intelligence
+  - Systems Programming
+Philosophy: Learn deeply. Build consistently.
+```
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,227</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+- Currently developing **NEBULA OS**.
+- Exploring low-level programming and kernel architecture.
+- Practicing algorithmic problem-solving using Java.
+- Interested in building reliable and meaningful software.
+- Documenting my engineering journey through public repositories.
 
-<p align="center">
+---
+
+## 🚀 Flagship Project — NEBULA OS
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=800&color=00FF88&center=true&vCenter=true&width=650&lines=NEBULA+OS+Booting...;Physical+Memory+Manager+Initialized;Paging+Enabled;Kernel+Tests+Passed;System+Ready." alt="NEBULA OS animation"/>
+
+</div>
+
+A collaborative operating system development project focused on understanding and implementing fundamental OS components from scratch.
+
+### My Contributions
+
+| Component | Status |
+|:---|:---:|
+| Bitmap-Based Physical Memory Manager | Completed |
+| Physical Page Allocation and Deallocation | Completed |
+| Memory Safety and Error Handling | Completed |
+| PMM Self-Tests — 12/12 | Passed |
+| Paging Integration Tests — 15/15 | Passed |
+| Windows-Based CLI — 80 Command Entries | Completed |
+| Kernel Integration and Regression Testing | In Progress |
+
+<div align="center">
+
+<a href="https://github.com/aviral911/NEBULA-Kernel">
+<img src="https://img.shields.io/badge/NEBULA-Kernel-6C3CE1?style=for-the-badge&logo=linux&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Shashwat1433/NEBULA-OS-">
+<img src="https://img.shields.io/badge/NEBULA-Team_Repository-00A6C7?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+## 🛠️ Technical Arsenal
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,java,python,js,html,css&theme=dark"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,mysql&theme=dark"/>
+
+### Areas of Interest
+
+<img src="https://img.shields.io/badge/Operating_Systems-0D1117?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data_Structures-6C3CE1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Science-FF6F00?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+</div>
+
+---
+
+## 📂 Selected Repositories
+
+| Project | Description | Language |
+|:---|:---|:---:|
+| [NEBULA Kernel](https://github.com/aviral911/NEBULA-Kernel) | Kernel development, memory management and testing | C |
+| [NEBULA OS](https://github.com/Shashwat1433/NEBULA-OS-) | Collaborative operating system project | C |
+| [LeetCode Solutions](https://github.com/aviral911/leetcodeSolutions) | Algorithmic problem-solving and DSA practice | Java |
+| [MY_CODESinos](https://github.com/aviral911/MY_CODESinos) | Programming exercises and personal learning | C |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="100%" src="https://www.gitskins.com/api/section/stats?username=aviral911&theme=github-dark&mode=dark" alt="GitHub Statistics"/>
+
+<br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=aviral911&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aviral911&bg_color=0D1117&color=00D9FF&line=6C3CE1&point=FFFFFF&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="aviral pandey GitHub proof metrics" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aviral911/aviral911/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aviral911/aviral911/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/aviral911/aviral911/output/github-contribution-grid-snake.svg"/>
 </picture>
-</p>
 
-<h2>Selected work</h2>
+</div>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&repos=aviral911%2FleetcodeSolutions%2Caviral911%2FNEBULA-OS-%2Caviral911%2FMY_CODESinos&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&repos=aviral911%2FleetcodeSolutions%2Caviral911%2FNEBULA-OS-%2Caviral911%2FMY_CODESinos&v=recruiter-projects-1&mode=dark" width="100%" alt="aviral pandey selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/aviral911/leetcodeSolutions">leetcodeSolutions</a></h3>
-<p>my leetcode solution</p>
-<p><sub>Java · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/aviral911/leetcodeSolutions">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Shashwat1433/NEBULA-OS-">NEBULA-OS-</a></h3><p>A selected public project.</p><p><sub>C · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/aviral911/MY_CODESinos">MY_CODESinos</a></h3><p>all contributions done by me</p><p><sub>C · ⭐ 0</sub></p></td>
-</tr>
-</table>
+## 💻 Problem Solving
 
-<h2>Technical toolkit</h2>
+<div align="center">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="aviral pandey technology stack" />
-</picture>
-</p>
+<img src="https://img.shields.io/badge/LeetCode-Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>74% of public code</sub></td>
-<td width="20%" align="center"><strong>C</strong><br /><sub>19% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>1% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/200%2B-Active_Days-00A86B?style=for-the-badge"/>
 
-<h2>Consistency signal</h2>
+</div>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=aviral911&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225933266%3Fu%3Db1de3776c2eb81a87841838a27f2092e1a3dd4d2%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="aviral pandey contribution activity" />
-</picture>
-</p>
+- Arrays and Strings
+- Linked Lists
+- Stacks and Queues
+- Trees and Graphs
+- Recursion and Algorithms
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/aviral911">GitHub</a></td>
-</tr>
-</table>
+## 🎯 Current Development Focus
 
-<p align="center"><sub>aviral pandey · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+- [x] Physical Memory Management
+- [x] Paging Integration
+- [x] Command Line Interface
+- [ ] Kernel Integration and Stability
+- [ ] Advanced Data Structures
+- [ ] Machine Learning Fundamentals
+- [ ] Further Open Source Contributions
+
+---
+
+<div align="center">
+
+### Engineering is a continuous process of learning and building.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Every+commit+is+a+step+forward.;Keep+learning.+Keep+building.;The+journey+continues..." />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C3CE1,100:00D9FF&height=120&section=footer"/>
+
+</div>
+
